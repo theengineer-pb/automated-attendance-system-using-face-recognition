@@ -1,5 +1,5 @@
 
-# 🎯 Face Recognition-Based Attendance System 🎓
+# 🎯 Automated Attendance System Using Face Recognition 🎓
 
 A smart web-based attendance system using Face Recognition technology, built with OpenCV and Flask. This system automatically marks attendance by identifying student faces and records them into an Excel sheet in real-time.
 
